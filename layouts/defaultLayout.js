@@ -5,7 +5,7 @@ export default async function () {
     <link rel="icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAGAAAAAAAAAAAAAAAAAAAAAAAAAAA" />
   </head>
   <body>
-    ${await this.require(`.${this.c.req.path.replace(/\/$/, "/index")}Page.js`)}
+    ${await this.require(`./pages${this.c.req.path.replace(/\/$/, "/index")}Page.js`)}
   </body>
 </html>
 `;

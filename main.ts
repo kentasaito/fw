@@ -6,7 +6,7 @@ const app = new Hono();
 
 app.get(
   "/*",
-  async (c) => c.html(await new Fw(c).require("./defaultLayout.js")),
+  async (c) => c.html(await new Fw(c).require("./layouts/defaultLayout.js")),
 );
 app.get("/static/*", serveStatic({ root: "./" }));
 
