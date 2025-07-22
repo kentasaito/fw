@@ -1,9 +1,11 @@
-export default async function (params) {
+export default async function () {
   return `<!DOCTYPE html>
 <html>
+  <head>
+    <link rel="icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAGAAAAAAAAAAAAAAAAAAAAAAAAAAA" />
+  </head>
   <body>
-    <h1>Hello ${params.name}</h1>
-    ${await this.require("./indexPage.js")}
+    ${await this.require(`.${this.c.req.path.replace(/\/$/, "/index")}Page.js`)}
   </body>
 </html>
 `;
