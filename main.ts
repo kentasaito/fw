@@ -2,8 +2,12 @@ import { Hono } from "@hono/hono";
 import { serveStatic } from "@hono/hono/deno";
 
 class Fw {
+  constructor(c) {
+    this.c = c;
+  }
+
   async require(path: string, params: object) {
-    return (await import(path)).default(this, params);
+    return (await import(path)).default.bind(this)(params);
   }
 }
 
