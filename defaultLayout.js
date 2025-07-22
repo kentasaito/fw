@@ -1,6 +1,10 @@
 export default async function (params) {
-  return `
-    Hello ${params.name}
+  return `<!DOCTYPE html>
+<html>
+  <body>
+    <h1>Hello ${params.name}</h1>
     ${await this.require("./indexPage.js")}
-  `;
+  </body>
+</html>
+`;
 }

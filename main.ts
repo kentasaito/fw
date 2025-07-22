@@ -1,17 +1,6 @@
-import { Context, Hono } from "@hono/hono";
+import { Hono } from "@hono/hono";
 import { serveStatic } from "@hono/hono/deno";
-
-class Fw {
-  c;
-
-  constructor(c: Context) {
-    this.c = c;
-  }
-
-  async require(path: string, params: object) {
-    return (await import(path)).default.bind(this)(params);
-  }
-}
+import { Fw } from "./Fw.ts";
 
 const app = new Hono();
 
