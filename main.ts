@@ -1,8 +1,10 @@
-import { Hono } from "@hono/hono";
+import { Context, Hono } from "@hono/hono";
 import { serveStatic } from "@hono/hono/deno";
 
 class Fw {
-  constructor(c) {
+  c;
+
+  constructor(c: Context) {
     this.c = c;
   }
 

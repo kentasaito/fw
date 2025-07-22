@@ -1,4 +1,4 @@
-export default function(params) {
+export default function () {
   return `
     indexPage
     ${console.log(this.c)}
