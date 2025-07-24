@@ -25,10 +25,10 @@ export class Dialog {
   constructor(element) {
     this.element = element;
     this.element.tabIndex = 0;
-    this.element.style.transform = "translateY(-100%)";
+    this.element.style.pointerEvents = "none";
+    this.element.style.opacity = "0";
     void this.element.offsetWidth;
-    this.element.style.transition = "transform 0.3s ease";
-    this.element.style.visibility = "visible";
+    this.element.style.transition = "opacity 0.3s ease";
 
     this.overlay = document.createElement("div");
     this.overlay.classList.add("dialogOverlay");
@@ -44,7 +44,8 @@ export class Dialog {
 
   show() {
     this.element.focus();
-    this.element.style.transform = "translateY(20px)";
+    this.element.style.pointerEvents = "auto";
+    this.element.style.opacity = 1;
 
     this.overlay.style.pointerEvents = "auto";
     this.overlay.style.opacity = 1;
@@ -52,7 +53,8 @@ export class Dialog {
 
   hide() {
     this.element.blur();
-    this.element.style.transform = "translateY(-100%)";
+    this.element.style.pointerEvents = "none";
+    this.element.style.opacity = 0;
 
     this.overlay.style.pointerEvents = "none";
     this.overlay.style.opacity = 0;
