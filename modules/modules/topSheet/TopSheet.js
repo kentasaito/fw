@@ -42,7 +42,8 @@ export class TopSheet {
     this.#handleSwipeOut();
   }
 
-  show() {
+  show(parentModal) {
+    this.parentModal = parentModal;
     this.element.focus();
     this.element.style.transform = "translateY(0)";
 
@@ -51,7 +52,11 @@ export class TopSheet {
   }
 
   hide() {
-    this.element.blur();
+    if (this.parentModal) {
+      this.parentModal.element.focus();
+    } else {
+      this.element.blur();
+    }
     this.element.style.transform = "translateY(-100%)";
 
     this.overlay.style.pointerEvents = "none";

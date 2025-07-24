@@ -17,7 +17,7 @@ document.querySelector("#hideDrawer").onclick = () => {
 };
 
 document.querySelector("#showTopSheet").onclick = () => {
-  topSheet.show();
+  topSheet.show(drawer);
 };
 
 document.querySelector("#hideTopSheet").onclick = () => {
@@ -25,7 +25,7 @@ document.querySelector("#hideTopSheet").onclick = () => {
 };
 
 document.querySelector("#showBottomSheet").onclick = () => {
-  bottomSheet.show();
+  bottomSheet.show(topSheet);
 };
 
 document.querySelector("#hideBottomSheet").onclick = () => {
@@ -33,7 +33,7 @@ document.querySelector("#hideBottomSheet").onclick = () => {
 };
 
 document.querySelector("#showDialog").onclick = () => {
-  dialog.show();
+  dialog.show(bottomSheet);
 };
 
 document.querySelector("#hideDialog").onclick = () => {

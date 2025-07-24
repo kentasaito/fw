@@ -42,7 +42,8 @@ export class Dialog {
     this.#handleSwipeOut();
   }
 
-  show() {
+  show(parentModal) {
+    this.parentModal = parentModal;
     this.element.focus();
     this.element.style.pointerEvents = "auto";
     this.element.style.opacity = 1;
@@ -52,7 +53,11 @@ export class Dialog {
   }
 
   hide() {
-    this.element.blur();
+    if (this.parentModal) {
+      this.parentModal.element.focus();
+    } else {
+      this.element.blur();
+    }
     this.element.style.pointerEvents = "none";
     this.element.style.opacity = 0;
 

@@ -8,20 +8,6 @@ export class BottomSheet {
     };
   }
 
-  #handleSwipeOut() {
-    let startY = 0;
-    this.element.addEventListener("touchstart", (e) => {
-      startY = e.touches[0].clientY;
-    });
-    this.element.addEventListener("touchend", (e) => {
-      const endY = e.changedTouches[0].clientY;
-      const diffY = endY - startY;
-      if (diffY <= -48) {
-        this.hide();
-      }
-    });
-  }
-
   constructor(element) {
     this.element = element;
     this.element.tabIndex = 0;
@@ -39,10 +25,10 @@ export class BottomSheet {
     this.element.parentNode.insertBefore(this.overlay, this.element);
 
     this.#handleKeydown();
-    this.#handleSwipeOut();
   }
 
-  show() {
+  show(parentModal) {
+    this.parentModal = parentModal;
     this.element.focus();
     this.element.style.transform = "translateY(0)";
 
@@ -51,7 +37,11 @@ export class BottomSheet {
   }
 
   hide() {
-    this.element.blur();
+    if (this.parentModal) {
+      this.parentModal.element.focus();
+    } else {
+      this.element.blur();
+    }
     this.element.style.transform = "translateY(100%)";
 
     this.overlay.style.pointerEvents = "none";

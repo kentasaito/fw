@@ -57,7 +57,8 @@ export class Drawer {
     this.#handleSwipeIn();
   }
 
-  show() {
+  show(parentModal) {
+    this.parentModal = parentModal;
     this.element.focus();
     this.element.style.transform = "translateX(0)";
 
@@ -66,7 +67,11 @@ export class Drawer {
   }
 
   hide() {
-    this.element.blur();
+    if (this.parentModal) {
+      this.parentModal.element.focus();
+    } else {
+      this.element.blur();
+    }
     this.element.style.transform = "translateX(-100%)";
 
     this.overlay.style.pointerEvents = "none";
