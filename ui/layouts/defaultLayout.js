@@ -1,5 +1,4 @@
 export default async function () {
-console.log(this.c.req.path.replace(/\/$/, "/index"));
   return `<!DOCTYPE html>
 <html>
   <head>
