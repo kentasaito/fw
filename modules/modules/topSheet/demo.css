@@ -1,0 +1,19 @@
+#topSheet {
+  background-color: hsl(15, 30%, 90%);
+  width: 320px;
+  height: 480px;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  > *:nth-last-child(2) {
+    flex-grow: 1;
+  }
+  > *:last-child {
+    height: 10rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
