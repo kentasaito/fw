@@ -10,7 +10,7 @@ export default function () {
         <div>
           <button id="hideTopSheet">Hide top sheet</button>
         </div>
-        <p>You can also hide the top sheet by swiping up on the top sheet, tapping the overlay, or pressing the Escape key.</p>
+        <p>You can also hide the top sheet by swiping up on the top sheet, tapping the backdrop, or pressing the Escape key.</p>
       </div>
     </div>
   `;

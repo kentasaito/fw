@@ -1,3 +1,3 @@
 カルーセルで苦労している。
-overlayはbackdrop。
-カルーセルのボタンとかがoverlay。
+backdropはbackdrop。
+カルーセルのボタンとかがbackdrop。

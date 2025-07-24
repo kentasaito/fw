@@ -10,7 +10,7 @@ export default function () {
         <div>
           <button id="hideDrawer">Hide drawer</button>
         </div>
-        <p>You can also hide the drawer by swiping left on the drawer, tapping the overlay, or pressing the Escape key.</p>
+        <p>You can also hide the drawer by swiping left on the drawer, tapping the backdrop, or pressing the Escape key.</p>
       </div>
     </div>
   `;

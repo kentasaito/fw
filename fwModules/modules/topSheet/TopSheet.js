@@ -31,7 +31,7 @@ export class TopSheet {
     this.element.style.visibility = "visible";
 
     this.backdrop = document.createElement("div");
-    this.backdrop.classList.add("topSheetOverlay");
+    this.backdrop.classList.add("topSheetBackdrop");
     this.backdrop.style.pointerEvents = "none";
     this.backdrop.style.opacity = 0;
     this.backdrop.style.transition = "opacity 0.3s ease";

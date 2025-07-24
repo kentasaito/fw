@@ -45,7 +45,7 @@ export class Drawer {
     this.element.style.visibility = "visible";
 
     this.backdrop = document.createElement("div");
-    this.backdrop.classList.add("drawerOverlay");
+    this.backdrop.classList.add("drawerBackdrop");
     this.backdrop.style.pointerEvents = "none";
     this.backdrop.style.opacity = 0;
     this.backdrop.style.transition = "opacity 0.3s ease";

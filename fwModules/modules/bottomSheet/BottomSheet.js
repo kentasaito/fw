@@ -17,7 +17,7 @@ export class BottomSheet {
     this.element.style.visibility = "visible";
 
     this.backdrop = document.createElement("div");
-    this.backdrop.classList.add("bottomSheetOverlay");
+    this.backdrop.classList.add("bottomSheetBackdrop");
     this.backdrop.style.pointerEvents = "none";
     this.backdrop.style.opacity = 0;
     this.backdrop.style.transition = "opacity 0.3s ease";

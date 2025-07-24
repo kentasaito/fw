@@ -31,7 +31,7 @@ export class Dialog {
     this.element.style.transition = "opacity 0.3s ease";
 
     this.backdrop = document.createElement("div");
-    this.backdrop.classList.add("dialogOverlay");
+    this.backdrop.classList.add("dialogBackdrop");
     this.backdrop.style.pointerEvents = "none";
     this.backdrop.style.opacity = 0;
     this.backdrop.style.transition = "opacity 0.3s ease";
