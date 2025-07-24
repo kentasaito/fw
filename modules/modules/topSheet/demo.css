@@ -1,5 +1,5 @@
 #topSheet {
-  background-color: hsl(15, 30%, 90%);
+  background-color: hsl(var(--hue), var(--saturation), 90%);
   width: 320px;
   height: 480px;
   padding: 0.5rem;

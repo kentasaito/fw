@@ -1,27 +1,22 @@
-export default function () {
+export default async function () {
   return `
-<style>
-  #drawer {
-    
-  }
-</style>
-<style>
-  #drawer {
-    background-color: hsl(15, 30%, 90%);
-    width: 320px;
-    height: 100dvh;
-    padding: 1rem;
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-</style>
-<div id="drawer">
-  <h1>Drawer</h1>
-  <h1>Drawer</h1>
-  <div style="margin-top: auto">
-    button
-  </div>
-</div>
-`;
+    <link rel="stylesheet" href="/modules/drawer/drawer.css">
+    <link rel="stylesheet" href="/modules/drawer/demo.css">
+    <link rel="stylesheet" href="/modules/topSheet/topSheet.css">
+    <link rel="stylesheet" href="/modules/topSheet/demo.css">
+    <link rel="stylesheet" href="/modules/bottomSheet/bottomSheet.css">
+    <link rel="stylesheet" href="/modules/bottomSheet/demo.css">
+    <link rel="stylesheet" href="/modules/dialog/dialog.css">
+    <link rel="stylesheet" href="/modules/dialog/demo.css">
+    <main>
+      <button id="showDrawer">Show drawer</button>
+      <p>You can also show the drawer by swiping right on the body.</p>
+      <button onclick="history.back()">&larr; Back</button>
+    </main>
+    ${await this.require(`./modules/drawer/drawerComponent.js`)}
+    ${await this.require(`./modules/topSheet/topSheetComponent.js`)}
+    ${await this.require(`./modules/bottomSheet/bottomSheetComponent.js`)}
+    ${await this.require(`./modules/dialog/dialogComponent.js`)}
+    <script type="module" src="/modules/showcase/demo.js"></script>
+  `;
 }
