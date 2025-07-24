@@ -1,0 +1,21 @@
+.bottomSheet {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0 auto;
+  height: 100dvh;
+
+  background-color: hsl(0, 0%, 95%);
+  width: 100%;
+}
+
+.bottomSheetOverlay {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100dvh;
+
+  background-color: hsla(0, 0%, 0%, 25%);
+}
