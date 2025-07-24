@@ -2,13 +2,21 @@ export default async function () {
   return `<!DOCTYPE html>
 <html>
   <head>
+    <meta name="viewport" content="width=360, user-scalable=no">
     <link rel="icon" href="data:" />
     <link rel="stylesheet" href="/static/reset.css" />
+    <link rel="stylesheet" href="/static/demo.css" />
   </head>
-  <body>
+  <body style="opacity: 0;">
     ${await this.require(
     `./modules${this.c.req.path.replace(/\/$/, "/index")}Page.js`,
   )}
+    <script type="module">
+      globalThis.addEventListener("pageshow", () => {
+        document.body.style.transition = "opacity 0.3s ease";
+        document.body.style.opacity = 1;
+      });
+    </script>
   </body>
 </html>
 `;

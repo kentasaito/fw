@@ -3,9 +3,15 @@ export default function () {
     <link rel="stylesheet" href="/modules/drawer/drawer.css">
     <link rel="stylesheet" href="/modules/drawer/demo.css">
     <button id="showDrawer">Show drawer</button>
-    <button id="hideDrawer">Hide drawer</button>
-    <div id="drawer" class="drawer" style="visibility: hidden;">
-      Drawer
+    <p>You can also show the drawer by swiping right on the body.</p>
+    <div id="drawer" class="drawer">
+      <h1>Drawer</h1>
+      <div>
+        <div>
+          <button id="hideDrawer">Hide drawer</button>
+        </div>
+        <p>You can also hide the drawer by swiping left on the drawer.</p>
+      </div>
     </div>
     <script type="module" src="/modules/drawer/demo.js"></script>
   `;
