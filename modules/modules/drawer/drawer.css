@@ -1,3 +1,5 @@
-* {
-  color: red;
+.drawer {
+  background-color: hsl(15, 30%, 90%);
+  width: 320px;
+  height: 100dvh;
 }
