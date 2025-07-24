@@ -5,7 +5,7 @@ export class Drawer {
       if (e.key === "Escape") {
         this.hide();
       }
-    }
+    };
   }
 
   #handleSwipeIn() {
