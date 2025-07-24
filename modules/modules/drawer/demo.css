@@ -16,3 +16,14 @@
     gap: 0.5rem;
   }
 }
+
+main {
+  height: 100dvh;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}

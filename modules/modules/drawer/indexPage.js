@@ -2,8 +2,11 @@ export default function () {
   return `
     <link rel="stylesheet" href="/modules/drawer/drawer.css">
     <link rel="stylesheet" href="/modules/drawer/demo.css">
-    <button id="showDrawer">Show drawer</button>
-    <p>You can also show the drawer by swiping right on the body.</p>
+    <main>
+      <button id="showDrawer">Show drawer</button>
+      <p>You can also show the drawer by swiping right on the body.</p>
+      <button onclick="history.back()">&larr; Back</button>
+    </main>
     <div id="drawer" class="drawer">
       <h1>Drawer</h1>
       <div>

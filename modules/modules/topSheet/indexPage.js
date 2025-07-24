@@ -2,7 +2,10 @@ export default function () {
   return `
     <link rel="stylesheet" href="/modules/topSheet/topSheet.css">
     <link rel="stylesheet" href="/modules/topSheet/demo.css">
-    <button id="showTopSheet">Show top sheet</button>
+    <main>
+      <button id="showTopSheet">Show top sheet</button>
+      <button onclick="history.back()">&larr; Back</button>
+    </main>
     <div id="topSheet" class="topSheet">
       <h1>Top Sheet</h1>
       <div>
