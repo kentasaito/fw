@@ -15,7 +15,7 @@ export class TopSheet {
     });
     this.element.addEventListener("touchend", (e) => {
       const endY = e.changedTouches[0].clientY;
-      const diffY = endX - startY;
+      const diffY = endY - startY;
       if (diffY <= -48) {
         this.hide();
       }
