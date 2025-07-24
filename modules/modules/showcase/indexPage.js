@@ -4,6 +4,8 @@ export default async function () {
     <link rel="stylesheet" href="/modules/drawer/demo.css">
     <link rel="stylesheet" href="/modules/topSheet/topSheet.css">
     <link rel="stylesheet" href="/modules/topSheet/demo.css">
+    <link rel="stylesheet" href="/modules/bottomSheet/bottomSheet.css">
+    <link rel="stylesheet" href="/modules/bottomSheet/demo.css">
     <main>
       <button id="showDrawer">Show drawer</button>
       <p>You can also show the drawer by swiping right on the body.</p>
@@ -11,6 +13,7 @@ export default async function () {
     </main>
     ${await this.require(`./modules/drawer/drawerComponent.js`)}
     ${await this.require(`./modules/topSheet/topSheetComponent.js`)}
+    ${await this.require(`./modules/bottomSheet/bottomSheetComponent.js`)}
     <script type="module" src="/modules/showcase/demo.js"></script>
   `;
 }
