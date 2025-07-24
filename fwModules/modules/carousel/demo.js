@@ -1,3 +1,3 @@
 import { Carousel } from "./Carousel.js";
 
-const carousel = new Carousel(document.querySelector("#carousel"));
+const carousel = new Carousel(document.querySelector("#topSheet"));

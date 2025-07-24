@@ -1,16 +1,5 @@
 export default function () {
   return `
-<style>
-main {
-  height: 100dvh;   
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-}
-</style>
     <main>
       <h1>Module Demos</h1>
       <a href="/drawer/">Drawer</a>
