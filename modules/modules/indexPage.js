@@ -16,7 +16,8 @@ main {
       <a href="/drawer/">Drawer</a>
       <a href="/topSheet/">Top Sheet</a>
       <a href="/bottomSheet/">Bottom Sheet</a>
-      <a href="/dialog/">Dialog</a>
+      <hr>
+      <a href="/showcase/">Showcase</a>
     </main>
   `;
 }
