@@ -1,0 +1,15 @@
+export default async function () {
+  return `<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="icon" href="data:" />
+    <link rel="stylesheet" href="/static/reset.css" />
+  </head>
+  <body>
+    ${await this.require(
+    `./modules${this.c.req.path.replace(/\/$/, "/index")}Page.js`,
+  )}
+  </body>
+</html>
+`;
+}
