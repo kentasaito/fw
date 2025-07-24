@@ -6,7 +6,7 @@ export default function () {
         <div>
           <button id="hideDialog">Hide dialog</button>
         </div>
-        <p>You can also hide the dialog by tapping the overlay, or pressing the Escape key.</p>
+        <p>You can also hide the dialog by tapping the backdrop, or pressing the Escape key.</p>
       </div>
     </div>
   `;

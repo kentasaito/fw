@@ -30,13 +30,13 @@ export class Dialog {
     void this.element.offsetWidth;
     this.element.style.transition = "opacity 0.3s ease";
 
-    this.overlay = document.createElement("div");
-    this.overlay.classList.add("dialogOverlay");
-    this.overlay.style.pointerEvents = "none";
-    this.overlay.style.opacity = 0;
-    this.overlay.style.transition = "opacity 0.3s ease";
-    this.overlay.onclick = () => this.hide();
-    this.element.parentNode.insertBefore(this.overlay, this.element);
+    this.backdrop = document.createElement("div");
+    this.backdrop.classList.add("dialogOverlay");
+    this.backdrop.style.pointerEvents = "none";
+    this.backdrop.style.opacity = 0;
+    this.backdrop.style.transition = "opacity 0.3s ease";
+    this.backdrop.onclick = () => this.hide();
+    this.element.parentNode.insertBefore(this.backdrop, this.element);
 
     this.#handleKeydown();
     this.#handleSwipeOut();
@@ -48,8 +48,8 @@ export class Dialog {
     this.element.style.pointerEvents = "auto";
     this.element.style.opacity = 1;
 
-    this.overlay.style.pointerEvents = "auto";
-    this.overlay.style.opacity = 1;
+    this.backdrop.style.pointerEvents = "auto";
+    this.backdrop.style.opacity = 1;
   }
 
   hide() {
@@ -61,7 +61,7 @@ export class Dialog {
     this.element.style.pointerEvents = "none";
     this.element.style.opacity = 0;
 
-    this.overlay.style.pointerEvents = "none";
-    this.overlay.style.opacity = 0;
+    this.backdrop.style.pointerEvents = "none";
+    this.backdrop.style.opacity = 0;
   }
 }

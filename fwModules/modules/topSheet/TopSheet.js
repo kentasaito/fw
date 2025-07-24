@@ -30,13 +30,13 @@ export class TopSheet {
     this.element.style.transition = "transform 0.3s ease";
     this.element.style.visibility = "visible";
 
-    this.overlay = document.createElement("div");
-    this.overlay.classList.add("topSheetOverlay");
-    this.overlay.style.pointerEvents = "none";
-    this.overlay.style.opacity = 0;
-    this.overlay.style.transition = "opacity 0.3s ease";
-    this.overlay.onclick = () => this.hide();
-    this.element.parentNode.insertBefore(this.overlay, this.element);
+    this.backdrop = document.createElement("div");
+    this.backdrop.classList.add("topSheetOverlay");
+    this.backdrop.style.pointerEvents = "none";
+    this.backdrop.style.opacity = 0;
+    this.backdrop.style.transition = "opacity 0.3s ease";
+    this.backdrop.onclick = () => this.hide();
+    this.element.parentNode.insertBefore(this.backdrop, this.element);
 
     this.#handleKeydown();
     this.#handleSwipeOut();
@@ -47,8 +47,8 @@ export class TopSheet {
     this.element.focus();
     this.element.style.transform = "translateY(0)";
 
-    this.overlay.style.pointerEvents = "auto";
-    this.overlay.style.opacity = 1;
+    this.backdrop.style.pointerEvents = "auto";
+    this.backdrop.style.opacity = 1;
   }
 
   hide() {
@@ -59,7 +59,7 @@ export class TopSheet {
     }
     this.element.style.transform = "translateY(-100%)";
 
-    this.overlay.style.pointerEvents = "none";
-    this.overlay.style.opacity = 0;
+    this.backdrop.style.pointerEvents = "none";
+    this.backdrop.style.opacity = 0;
   }
 }
