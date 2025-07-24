@@ -1,5 +1,5 @@
 .drawer {
-  position: absolute;
+  position: fixed;
   left: 0;
   top: 0;
   height: 100dvh;
@@ -9,7 +9,7 @@
 }
 
 .drawerOverlay {
-  position: absolute;
+  position: fixed;
   left: 0;
   top: 0;
   width: 100%;

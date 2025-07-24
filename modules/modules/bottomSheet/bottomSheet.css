@@ -1,5 +1,5 @@
 .bottomSheet {
-  position: absolute;
+  position: fixed;
   left: 0;
   right: 0;
   bottom: 0;
@@ -11,7 +11,7 @@
 }
 
 .bottomSheetOverlay {
-  position: absolute;
+  position: fixed;
   left: 0;
   bottom: 0;
   width: 100%;
