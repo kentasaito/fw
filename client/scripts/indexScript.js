@@ -1,7 +1,7 @@
-import { Drawer } from "/modules/drawer/Drawer.js";
-import { TopSheet } from "/modules/topSheet/TopSheet.js";
-import { BottomSheet } from "/modules/bottomSheet/BottomSheet.js";
-import { Dialog } from "/modules/dialog/Dialog.js";
+import { Drawer } from "../../modules/drawer/Drawer.js";
+import { TopSheet } from "../../modules/topSheet/TopSheet.js";
+import { BottomSheet } from "../../modules/bottomSheet/BottomSheet.js";
+import { Dialog } from "../../modules/dialog/Dialog.js";
 
 const drawer = new Drawer(document.querySelector("#drawer"));
 const topSheet = new TopSheet(document.querySelector("#topSheet"));
