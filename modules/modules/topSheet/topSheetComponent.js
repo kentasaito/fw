@@ -1,0 +1,13 @@
+export default function () {
+  return `
+    <div id="topSheet" class="topSheet">
+      <h1>Top Sheet</h1>
+      <div>
+        <div>
+          <button id="hideTopSheet">Hide top sheet</button>
+        </div>
+        <p>You can also hide the top sheet by swiping up on the top sheet, tapping the overlay, or pressing the Escape key.</p>
+      </div>
+    </div>
+  `;
+}
