@@ -1,0 +1,17 @@
+:root {
+  --hue: 15;
+  --saturation: 30%;
+}
+
+body {
+  height: 100dvh;
+}
+
+h1 {
+  font-size: 1.25rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  background-color: hsla(0, 0%, 0%, 12.5%);
+}
