@@ -10,7 +10,7 @@
     flex-grow: 1;
   }
   > *:last-child {
-    height: 10rem;
+    height: 6rem;
     text-align: center;
     display: flex;
     flex-direction: column;
