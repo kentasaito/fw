@@ -44,7 +44,7 @@ export class Dialog {
 
   show() {
     this.element.focus();
-    this.element.style.transform = "translateY(0)";
+    this.element.style.transform = "translateY(20px)";
 
     this.overlay.style.pointerEvents = "auto";
     this.overlay.style.opacity = 1;
