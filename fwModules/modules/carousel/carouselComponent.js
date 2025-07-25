@@ -5,9 +5,10 @@ export default function () {
         <div class="templates">
           <div class="item">
             <img class="image">
-            <h1 class="name" style="font-size: 1.5rem"></h1>
-            <p class="quote" style="text-align: center"></p>
-            <div class="buttons" style="margin-top: auto">
+            <h1 class="name"></h1>
+            <p class="quote"></p>
+            <hr>
+            <div class="buttons">
               <button class="showBottomSheet">Show bottom sheet</button>
             </div>
           </div>

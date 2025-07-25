@@ -2,14 +2,14 @@
   width: 320px;
   height: 480px;
   background-color: hsl(var(--hue), var(--saturation), 90%);
-  padding: 0.5rem;
   display: flex;
   flex-direction: column;
   > .items {
+    height: 100%;
     > .instances {
       display: flex;
       > .item {
-        padding: 2rem;
+        padding: 3rem 3rem 1rem;
         align-items: center;
         display: flex;
         flex-direction: column;
@@ -19,17 +19,10 @@
           width: 128px;
           height: 128px;
         }
+        > hr {
+          flex-grow: 1;
+        }
       }
     }
-  }
-  > hr {
-    flex-grow: 1;
-  }
-  > div:nth-last-of-type(1) {
-    height: 16rem;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
   }
 }
