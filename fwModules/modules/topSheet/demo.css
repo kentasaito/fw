@@ -9,7 +9,7 @@
   > *:nth-last-child(2) {
     flex-grow: 1;
   }
-  > *:last-child {
+  > *:not(.overlay):last-of-type {
     height: 16rem;
     text-align: center;
     display: flex;
