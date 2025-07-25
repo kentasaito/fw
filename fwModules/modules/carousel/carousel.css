@@ -1,5 +1,9 @@
 .carousel {
   overflow: hidden;
+  position: relative;
+  background-color: hsl(0, 0%, 95%);
+  width: 100%;
+  height: 100%;
   > .items {
     > .templates, .instances {
       height: 100%;
@@ -11,13 +15,6 @@
       display: none;
     }
   }
-}
-
-.carousel {
-  position: relative;
-  background-color: hsl(0, 0%, 95%);
-  width: 100%;
-  height: 100%;
   > .carouselOverlay {
     position: absolute;
     left: 0;
