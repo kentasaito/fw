@@ -140,11 +140,10 @@ export class Carousel {
       this.update();
       return;
     }
-    this.backword.style.visibility = (index > 0)
+    this.backword.style.visibility = (index > 0) ? "visible" : "hidden";
+    this.forword.style.visibility = (index < keys.length - 1)
       ? "visible"
       : "hidden";
-    this.forword.style.visibility =
-      (index < keys.length - 1) ? "visible" : "hidden";
   }
 
   set(key, callback) {

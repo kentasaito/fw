@@ -3,7 +3,7 @@ import { items } from "./items.js";
 
 const carousel = new Carousel(
   document.querySelector("#carousel"),
-  items, 
+  items,
   (element, data) => {
     element.querySelector(".image").setAttribute(
       "src",
