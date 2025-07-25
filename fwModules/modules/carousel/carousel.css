@@ -1,0 +1,19 @@
+#carousel {
+  background-color: hsl(var(--hue), var(--saturation), 90%);
+  width: 320px;
+  height: 480px;
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  > hr {
+    flex-grow: 1;
+  }
+  > div:nth-last-of-type(1) {
+    height: 16rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
