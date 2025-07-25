@@ -4,7 +4,11 @@ export class Carousel {
     this.first.textContent = "First";
     this.first.style.pointerEvents = "auto";
     this.first.onclick = () => {
-      alert("first");
+      const keys = Array.from(this.items.keys());
+      const index = keys.indexOf(this.current);
+      if (index === -1 || index === 0) return;
+      this.set(keys[0]);
+      this.element.focus();
     };
     this.backword.append(this.first);
   }
@@ -14,7 +18,25 @@ export class Carousel {
     this.prev.textContent = "Prev";
     this.prev.style.pointerEvents = "auto";
     this.prev.onclick = () => {
-      alert("prev");
+      if (this.busy) return;
+      const keys = Array.from(this.items.keys());
+      const index = keys.indexOf(this.current);
+      if (index === -1 || index === 0) return;
+      this.set(keys[index - 1], (item, instances) => {
+        instances.prepend(item);
+        instances.style.transition = "none";
+        instances.style.transform = "translateX(-100%)";
+        void instances.offsetWidth;
+        instances.ontransitionend = () => {
+          instances.style.transition = "none";
+          instances.children[1].remove();
+          this.busy = false;
+          this.element.focus();
+        };
+        instances.style.transition = "all 0.3s ease";
+        instances.style.transform = "translateX(0%)";
+        this.busy = true;
+      });
     };
     this.backword.append(this.prev);
   }
@@ -91,6 +113,7 @@ export class Carousel {
 
   constructor(element, items, renderCallback) {
     this.element = element;
+    this.element.tabIndex = 0;
     this.items = items;
     this.renderCallback = renderCallback;
 
