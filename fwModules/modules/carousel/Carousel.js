@@ -1,4 +1,10 @@
 export class Carousel {
+  this.data = new Map({
+    "0": {name:"Zero"},
+    "1": {name:"One"},
+    "2": {name:"Two"},
+  });
+  this.current = "0";
   constructor(element) {
     this.element = element;
 
@@ -42,12 +48,14 @@ export class Carousel {
     this.next = document.createElement("button");
     this.next.textContent = "Next";
     this.next.style.pointerEvents = "auto";
-    this.next.onclick = () => {
-      alert("next");
-    };
+    this.next.onclick = this.next;
     this.forword.append(this.next);
     this.overlay.append(this.forword);
 
     this.element.append(this.overlay);
+  }
+
+  next() {
+    alert("next");
   }
 }
