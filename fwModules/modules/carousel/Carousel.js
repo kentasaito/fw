@@ -1,11 +1,5 @@
 export class Carousel {
-  this.data = new Map({
-    "0": {name:"Zero"},
-    "1": {name:"One"},
-    "2": {name:"Two"},
-  });
-  this.current = "0";
-  constructor(element) {
+  constructor(element, items, renderCallback) {
     this.element = element;
 
     this.overlay = document.createElement("aside");

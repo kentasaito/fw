@@ -1,3 +1,5 @@
 import { Carousel } from "./Carousel.js";
+import { items } from "./items.js";
 
-const carousel = new Carousel(document.querySelector("#topSheet"));
+const carousel = new Carousel(document.querySelector("#topSheet"), items, () => {
+});
