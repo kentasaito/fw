@@ -4,9 +4,6 @@
       display: flex;
     }
   }
-}
-
-#carousel {
   width: 320px;
   height: 480px;
   background-color: hsl(var(--hue), var(--saturation), 90%);
