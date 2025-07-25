@@ -9,6 +9,8 @@
     > .instances {
       display: flex;
       > .item {
+        padding: 2rem;
+        align-items: center;
         display: flex;
         flex-direction: column;
         gap: 0.5rem;

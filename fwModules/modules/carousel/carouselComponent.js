@@ -3,10 +3,7 @@ export default function () {
     <div id="carousel" class="carousel">
       <div class="items">
         <div class="templates">
-          <div
-            class="item"
-            style="display: flex; flex-direction: column; align-items: center; padding: 2rem"
-          >
+          <div class="item">
             <img
               class="image"
               style="border-radius: 50%; width: 128px; height: 128px"
