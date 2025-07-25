@@ -33,7 +33,11 @@ export class Carousel {
     this.last.textContent = "Last";
     this.last.style.pointerEvents = "auto";
     this.last.onclick = () => {
-      alert("last");
+      const keys = Array.from(this.items.keys());
+      const index = keys.indexOf(this.current);
+      if (index === -1 || index === keys.length - 1) return;
+      this.set(keys[keys.length - 1]);
+      this.element.focus();
     };
   }
 
@@ -43,7 +47,23 @@ export class Carousel {
     this.next.textContent = "Next";
     this.next.style.pointerEvents = "auto";
     this.next.onclick = () => {
-      alert("next");
+      if (this.busy) return;
+      const keys = Array.from(this.items.keys());
+      const index = keys.indexOf(this.current);
+      if (index === -1 || index === keys.length - 1) return;
+      this.set(keys[index + 1], (item, instances) => {
+        instances.append(item);
+        instances.ontransitionend = () => {
+          instances.style.transition = "none";
+          instances.style.transform = "translateX(0)";
+          instances.children[0].remove();
+          this.busy = false;
+          this.element.focus();
+        };
+        instances.style.transition = "all 0.3s ease";
+        instances.style.transform = "translateX(-100%)";
+        this.busy = true;
+      });
     };
     this.forword.append(this.next);
   }
