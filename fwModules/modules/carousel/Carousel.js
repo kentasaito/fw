@@ -77,6 +77,33 @@ export class Carousel {
     this.#overlay();
   }
 
+  update() {
+    if (this.current === null) {
+      this.element.querySelector(".backword").style.visibility = "hidden";
+      this.element.querySelector(".forword").style.visibility = "hidden";
+      return;
+    }
+    const keys = Array.from(this.items.keys());
+    const index = keys.indexOf(this.current);
+    if (index === -1) {
+      const item = this.element.querySelector(".items .templates .missing-item")
+        .cloneNode(true);
+      const instances = this.element.querySelector(".items .instances");
+
+      instances.textContent = "";
+      instances.append(item);
+
+      this.current = null;
+      this.update();
+      return;
+    }
+    this.backword.style.visibility = (index > 0)
+      ? "visible"
+      : "hidden";
+    this.forword.style.visibility =
+      (index < keys.length - 1) ? "visible" : "hidden";
+  }
+
   set(key, callback) {
     const item = this.element.querySelector(".items .templates .item")
       .cloneNode(
@@ -95,7 +122,7 @@ export class Carousel {
       this.update();
       return;
     }
-    this.render(item, data);
+    this.renderCallback(item, data);
     const instances = this.element.querySelector(".items .instances");
 
     if (callback) {
