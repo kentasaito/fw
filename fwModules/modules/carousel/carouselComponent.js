@@ -4,10 +4,7 @@ export default function () {
       <div class="items">
         <div class="templates">
           <div class="item">
-            <img
-              class="image"
-              style="border-radius: 50%; width: 128px; height: 128px"
-            >
+            <img class="image">
             <h1 class="name" style="font-size: 1.5rem"></h1>
             <p class="quote" style="text-align: center"></p>
             <div class="buttons" style="margin-top: auto">
