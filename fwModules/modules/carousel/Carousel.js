@@ -1,15 +1,5 @@
 export class Carousel {
-  constructor(element, items, renderCallback) {
-    this.element = element;
-
-    this.overlay = document.createElement("aside");
-    this.overlay.classList.add("carouselOverlay");
-    this.overlay.style.display = "flex";
-    this.overlay.style.pointerEvents = "none";
-
-    this.backword = document.createElement("div");
-    this.backword.style.display = "flex";
-    this.backword.style.flexDirection = "column";
+  #first() {
     this.first = document.createElement("button");
     this.first.textContent = "First";
     this.first.style.pointerEvents = "auto";
@@ -17,6 +7,9 @@ export class Carousel {
       alert("first");
     };
     this.backword.append(this.first);
+  }
+
+  #prev() {
     this.prev = document.createElement("button");
     this.prev.textContent = "Prev";
     this.prev.style.pointerEvents = "auto";
@@ -24,32 +17,63 @@ export class Carousel {
       alert("prev");
     };
     this.backword.append(this.prev);
+  }
+
+  #backword() {
+    this.backword = document.createElement("div");
+    this.backword.style.display = "flex";
+    this.backword.style.flexDirection = "column";
+    this.#first();
+    this.#prev();
     this.overlay.append(this.backword);
+  }
 
-    this.hr = document.createElement("hr");
-    this.overlay.append(this.hr);
-
-    this.forword = document.createElement("div");
-    this.forword.style.display = "flex";
-    this.forword.style.flexDirection = "column";
+  #last() {
     this.last = document.createElement("button");
     this.last.textContent = "Last";
     this.last.style.pointerEvents = "auto";
     this.last.onclick = () => {
       alert("last");
     };
+  }
+
+  #next() {
     this.forword.append(this.last);
     this.next = document.createElement("button");
     this.next.textContent = "Next";
     this.next.style.pointerEvents = "auto";
-    this.next.onclick = this.next;
+    this.next.onclick = () => {
+      alert("next");
+    };
     this.forword.append(this.next);
-    this.overlay.append(this.forword);
+  }
 
+  #forword() {
+    this.forword = document.createElement("div");
+    this.forword.style.display = "flex";
+    this.forword.style.flexDirection = "column";
+    this.#last();
+    this.#next();
+    this.overlay.append(this.forword);
+  }
+
+  #overlay() {
+    this.overlay = document.createElement("aside");
+    this.overlay.classList.add("carouselOverlay");
+    this.overlay.style.display = "flex";
+    this.overlay.style.pointerEvents = "none";
+    this.#backword();
+    this.hr = document.createElement("hr");
+    this.overlay.append(this.hr);
+    this.#forword();
     this.element.append(this.overlay);
   }
 
-  next() {
-    alert("next");
+  constructor(element, items, renderCallback) {
+    this.element = element;
+    this.items = items;
+    this.renderCallback = renderCallback;
+
+    this.#overlay();
   }
 }
