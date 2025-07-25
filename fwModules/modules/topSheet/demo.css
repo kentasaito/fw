@@ -6,10 +6,10 @@
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  > *:nth-last-child(2) {
+  > hr {
     flex-grow: 1;
   }
-  > *:last-child {
+  > div:nth-last-of-type(1) {
     height: 16rem;
     text-align: center;
     display: flex;

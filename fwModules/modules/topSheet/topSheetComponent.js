@@ -2,6 +2,7 @@ export default function () {
   return `
     <div id="topSheet" class="topSheet">
       <h1>Top Sheet</h1>
+      <hr>
       <div>
         <div>
           <button id="showBottomSheet">Show bottom sheet</button>
