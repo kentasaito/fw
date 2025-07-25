@@ -76,4 +76,48 @@ export class Carousel {
 
     this.#overlay();
   }
+
+  set(key, callback) {
+    const item = this.element.querySelector(".items .templates .item")
+      .cloneNode(
+        true,
+      );
+    const data = this.items.get(key);
+    if (!data) {
+      const item = this.element.querySelector(".items .templates .missing-item")
+        .cloneNode(true);
+      const instances = this.element.querySelector(".items .instances");
+
+      instances.textContent = "";
+      instances.append(item);
+
+      this.current = null;
+      this.update();
+      return;
+    }
+    this.render(item, data);
+    const instances = this.element.querySelector(".items .instances");
+
+    if (callback) {
+      callback(item, instances);
+    } else {
+      instances.textContent = "";
+      instances.append(item);
+    }
+
+    this.current = key;
+    this.update();
+  }
+
+  clear() {
+    const item = this.element.querySelector(".items .templates .no-items")
+      .cloneNode(true);
+    const instances = this.element.querySelector(".items .instances");
+
+    instances.textContent = "";
+    instances.append(item);
+
+    this.current = null;
+    this.update();
+  }
 }
