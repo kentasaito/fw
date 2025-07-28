@@ -2,14 +2,14 @@ export default function () {
   return `
     <main>
       <h1>Module Demos</h1>
-      <a href="/drawer/">Drawer</a>
-      <a href="/topSheet/">Top Sheet</a>
-      <a href="/bottomSheet/">Bottom Sheet</a>
-      <a href="/dialog/">Dialog</a>
+      <a href="/ui/drawer/">Drawer</a>
+      <a href="/ui/topSheet/">Top Sheet</a>
+      <a href="/ui/bottomSheet/">Bottom Sheet</a>
+      <a href="/ui/dialog/">Dialog</a>
       <hr>
-      <a href="/carousel/">Carousel</a>
+      <a href="/ui/carousel/">Carousel</a>
       <hr>
-      <a href="/showcase/">Showcase</a>
+      <a href="/ui/showcase/">Showcase</a>
     </main>
   `;
 }

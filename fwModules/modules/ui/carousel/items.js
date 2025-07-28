@@ -18,28 +18,28 @@ export const items = new Map([
     name: "Isaac Newton",
     quote:
       "If I have seen further it is by standing on the shoulders of Giants.",
-    image: await to64("/modules/carousel/images/0.jpg"),
+    image: await to64("/modules/ui/carousel/images/0.jpg"),
   }],
   ["1", {
     name: "Marie Curie",
     quote: "Nothing in life is to be feared, it is only to be understood.",
-    image: await to64("/modules/carousel/images/1.jpg"),
+    image: await to64("/modules/ui/carousel/images/1.jpg"),
   }],
   ["2", {
     name: "Albert Einstein",
     quote: "Imagination is more important than knowledge.",
-    image: await to64("/modules/carousel/images/2.jpg"),
+    image: await to64("/modules/ui/carousel/images/2.jpg"),
   }],
   ["3", {
     name: "Charles Darwin",
     quote:
       "It is not the strongest of the species that survives, nor the most intelligent, but the one most responsive to change.",
-    image: await to64("/modules/carousel/images/3.jpg"),
+    image: await to64("/modules/ui/carousel/images/3.jpg"),
   }],
   ["4", {
     name: "Michael Faraday",
     quote:
       "Nothing is too wonderful to be true if it be consistent with the laws of nature.",
-    image: await to64("/modules/carousel/images/4.jpg"),
+    image: await to64("/modules/ui/carousel/images/4.jpg"),
   }],
 ]);

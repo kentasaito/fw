@@ -4,6 +4,7 @@ import { Fw } from "./Fw.js";
 
 const app = new Hono();
 
+app.get("/favicon.ico", (c) => c.body(null, 204));
 app.get("/static/*", serveStatic({ root: "./" }));
 app.get("/modules/*", serveStatic({ root: "./" }));
 app.get("/client/scripts/*", serveStatic({ root: "./" }));

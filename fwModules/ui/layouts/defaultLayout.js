@@ -3,7 +3,6 @@ export default async function () {
 <html>
   <head>
     <meta name="viewport" content="width=360, user-scalable=no">
-    <link rel="icon" href="data:" />
     <link rel="stylesheet" href="/static/reset.css" />
     <link rel="stylesheet" href="/static/demo.css" />
   </head>
