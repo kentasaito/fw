@@ -1,0 +1,22 @@
+export class WebSocketClient {
+  constructor() {
+    const websocket = new WebSocket("ws://localhost:8001/ws"); // 自動化
+
+    websocket.onopen = () => {
+      console.log("CONNECTED");
+      websocket.send("hello");
+    };
+
+    websocket.onclose = () => {
+      console.log("DISCONNECTED");
+    };
+
+    websocket.onmessage = (event) => {
+      console.log(`RECEIVED: ${event.data}`);
+    };
+
+    websocket.onerror = (event) => {
+      console.log(`ERROR: ${event.data}`);
+    };
+  }
+}

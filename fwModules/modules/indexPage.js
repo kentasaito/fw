@@ -12,7 +12,7 @@ export default function () {
       <hr>
       <a href="/ui/showcase/">Showcase</a>
       <h2>Logic</h2>
-      <a href="/logic/drawer/">Drawer</a>
+      <a href="/logic/webSocket/">Web Socket</a>
     </main>
   `;
 }
