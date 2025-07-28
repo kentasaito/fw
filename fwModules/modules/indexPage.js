@@ -2,6 +2,7 @@ export default function () {
   return `
     <main>
       <h1>Module Demos</h1>
+      <h2>UI</h2>
       <a href="/ui/drawer/">Drawer</a>
       <a href="/ui/topSheet/">Top Sheet</a>
       <a href="/ui/bottomSheet/">Bottom Sheet</a>
@@ -10,6 +11,8 @@ export default function () {
       <a href="/ui/carousel/">Carousel</a>
       <hr>
       <a href="/ui/showcase/">Showcase</a>
+      <h2>Logic</h2>
+      <a href="/logic/drawer/">Drawer</a>
     </main>
   `;
 }
