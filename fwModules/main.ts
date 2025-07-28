@@ -5,9 +5,7 @@ import { WebSocketServer } from "./modules/logic/webSocket/WebSocketServer.ts";
 
 const app = new Hono();
 
-app.get('/ws', WebSocketServer.route());
-
-
+app.get("/ws", WebSocketServer.route());
 app.get("/favicon.ico", (c) => c.body(null, 204));
 app.get("/static/*", serveStatic({ root: "./" }));
 app.get("/modules/*", serveStatic({ root: "./" }));
