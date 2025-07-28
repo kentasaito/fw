@@ -9,7 +9,7 @@ app.get("/static/*", serveStatic({ root: "./" }));
 app.get("/modules/*", serveStatic({ root: "./" }));
 app.get(
   "/*",
-  async (c) => c.html(await new Fw(c).require("./ui/layouts/defaultLayout.js")),
+  async (c) => c.html(await new Fw(c).require("./modules/defaultLayout.js")),
 );
 
 Deno.serve({ port: 8001 }, app.fetch);
