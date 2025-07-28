@@ -21,16 +21,6 @@ document.querySelector("#showTopSheet").onclick = () => {
   topSheet.show(drawer);
 };
 
-/*
-document.querySelector("#hideTopSheet").onclick = () => {
-  topSheet.hide();
-};
-
-document.querySelector("#showBottomSheet").onclick = () => {
-  bottomSheet.show(topSheet);
-};
-*/
-
 document.querySelector("#hideBottomSheet").onclick = () => {
   bottomSheet.hide();
 };

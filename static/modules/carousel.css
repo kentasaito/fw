@@ -1,0 +1,33 @@
+#carousel {
+  width: 320px;
+  height: 480px;
+  background-color: hsl(var(--hue), var(--saturation), 90%);
+  display: flex;
+  flex-direction: column;
+  > .items {
+    height: 100%;
+    > .instances {
+      display: flex;
+      > .item {
+        padding: 3rem 3rem 1rem;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        > img {
+          border-radius: 50%;
+          width: 128px;
+          height: 128px;
+        }
+        > hr {
+          flex-grow: 1;
+        }
+      }
+    }
+  }
+}
+
+#historyBack {
+  position: fixed;
+  bottom: 0.5rem;
+}
