@@ -4,7 +4,7 @@ export default async function () {
     <link rel="stylesheet" href="/modules/ui/carousel/demo.css">
     <main>
       ${await this.require(`./modules/ui/carousel/carouselComponent.js`)}
-      <button onclick="history.back()">&larr; Back</button>
+      <button id="historyBack" onclick="history.back()">&larr; Back</button>
     </main>
     <script type="module" src="/modules/ui/carousel/demo.js"></script>
   `;

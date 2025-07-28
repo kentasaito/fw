@@ -1,6 +1,6 @@
 export default function () {
   return `
-    <div id="carousel" class="carousel">
+    <div id="carousel" class="topSheet carousel">
       <div class="items">
         <div class="templates">
           <div class="item">

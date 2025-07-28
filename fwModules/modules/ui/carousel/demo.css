@@ -26,3 +26,8 @@
     }
   }
 }
+
+#historyBack {
+  position: fixed;
+  bottom: 0.5rem;
+}
