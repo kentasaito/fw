@@ -1,12 +1,22 @@
 import { upgradeWebSocket } from "@hono/hono/deno";
 
+export class ApiHandler {
+  static enterRoom(ws) {
+    ws.send("You entered the room.");
+  }
+}
+
 export class WebSocketServer {
   static route() {
     return upgradeWebSocket(() => {
       return {
         onMessage: (event, ws) => {
-          console.log(`Message from client: ${event.data}`);
-          ws.send("Hello from server!");
+          const data = JSON.parse(event.data);
+          if (typeof ApiHandler[data.apiName] === "function") {
+            ApiHandler[data.apiName](ws, data?.params);
+          } else {
+            console.error("Invalid API");
+          }
         },
         onClose: () => {
           console.log("Connection closed");

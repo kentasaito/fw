@@ -4,7 +4,7 @@ export class WebSocketClient {
 
     websocket.onopen = () => {
       console.log("CONNECTED");
-      websocket.send("hello");
+      websocket.send(JSON.stringify({ apiName: "enterRoom" }));
     };
 
     websocket.onclose = () => {
