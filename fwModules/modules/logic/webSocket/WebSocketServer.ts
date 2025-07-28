@@ -2,7 +2,7 @@ import { upgradeWebSocket } from "@hono/hono/deno";
 
 export class ApiHandler {
   static enterRoom(ws) {
-    ws.send("You entered the room.");
+    ws.send(JSON.stringify({ eventName: "enterRoom" }));
   }
 }
 

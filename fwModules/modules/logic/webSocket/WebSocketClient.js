@@ -1,22 +1,37 @@
-export class WebSocketClient {
-  constructor() {
-    const websocket = new WebSocket("ws://localhost:8001/ws"); // 自動化
+export class EventHandler {
+  static enterRoom(ws) {
+    console.log("You entered the room.");
+  }
+}
 
-    websocket.onopen = () => {
+export class WebSocketClient {
+  static connect() {
+    this.ws = new WebSocket("ws://localhost:8001/ws"); // 自動化すること
+
+    this.ws.onopen = () => {
       console.log("CONNECTED");
-      websocket.send(JSON.stringify({ apiName: "enterRoom" }));
+      this.send("enterRoom");
     };
 
-    websocket.onclose = () => {
+    this.ws.onclose = () => {
       console.log("DISCONNECTED");
     };
 
-    websocket.onmessage = (event) => {
-      console.log(`RECEIVED: ${event.data}`);
+    this.ws.onmessage = (event) => {
+      const data = JSON.parse(event.data);
+      if (typeof EventHandler[data.eventName] === "function") {
+        EventHandler[data.eventName](this.ws, data?.params);
+      } else {
+        console.error("Invalid API", data.eventName);
+      }
     };
 
-    websocket.onerror = (event) => {
+    this.ws.onerror = (event) => {
       console.log(`ERROR: ${event.data}`);
     };
+  }
+
+  static send(apiName, params = {}) {
+    this.ws.send(JSON.stringify({ apiName, params }));
   }
 }
