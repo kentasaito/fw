@@ -7,9 +7,8 @@ import { WebSocketServer } from "./modules/logic/webSocket/WebSocketServer.ts";
 const app = new Hono();
 const webSocketServer = new WebSocketServer();
 
-app.get(
-  '/ws',
-  upgradeWebSocket((c) => {
+class C {
+  static f = upgradeWebSocket((c) => {
     return {
       onMessage(event, ws) {
         console.log(`Message from client: ${event.data}`)
@@ -20,7 +19,10 @@ app.get(
       },
     }
   })
-)
+}
+
+app.get('/ws', C.f)
+
 
 app.get("/favicon.ico", (c) => c.body(null, 204));
 app.get("/static/*", serveStatic({ root: "./" }));
