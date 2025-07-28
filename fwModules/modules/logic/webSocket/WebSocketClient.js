@@ -1,10 +1,8 @@
-export class EventHandler {
-  static enterRoom(ws) {
-    console.log("You entered the room.");
-  }
-}
-
 export class WebSocketClient {
+  static setHandler(handler) {
+    this.handler = handler;
+  }
+
   static connect() {
     this.ws = new WebSocket("ws://localhost:8001/ws"); // 自動化すること
 
@@ -19,8 +17,8 @@ export class WebSocketClient {
 
     this.ws.onmessage = (event) => {
       const data = JSON.parse(event.data);
-      if (typeof EventHandler[data.eventName] === "function") {
-        EventHandler[data.eventName](this.ws, data?.params);
+      if (typeof this.handler[data.eventName] === "function") {
+        this.handler[data.eventName](this.ws, data?.params);
       } else {
         console.error("Invalid API", data.eventName);
       }
