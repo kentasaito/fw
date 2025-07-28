@@ -1,10 +1,5 @@
 import { WebSocketClient } from "./WebSocketClient.js";
-
-export class DemoEventHandler {
-  static enterRoom(ws) {
-    console.log("You entered the room.");
-  }
-}
+import { DemoEventHandler } from "./DemoEventHandler.js";
 
 WebSocketClient.setHandler(DemoEventHandler);
 WebSocketClient.connect();
