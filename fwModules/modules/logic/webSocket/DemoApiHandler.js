@@ -1,4 +1,4 @@
-import { WebSocketServer } from "./WebSocketServer.ts";
+import { WebSocketServer } from "./WebSocketServer.js";
 
 export class DemoApiHandler {
   static enterRoom(ws) {

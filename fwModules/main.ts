@@ -1,8 +1,8 @@
 import { Hono } from "@hono/hono";
 import { serveStatic } from "@hono/hono/deno";
 import { Fw } from "./Fw.js";
-import { WebSocketServer } from "./modules/logic/webSocket/WebSocketServer.ts";
-import { DemoApiHandler } from "./modules/logic/webSocket/DemoApiHandler.ts";
+import { WebSocketServer } from "./modules/logic/webSocket/WebSocketServer.js";
+import { DemoApiHandler } from "./modules/logic/webSocket/DemoApiHandler.js";
 
 const app = new Hono();
 
