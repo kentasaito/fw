@@ -13,10 +13,7 @@ export default async function () {
       alert('通知の許可もろてへんで！');
       return;
     }
-      alert('通知の許可はもろてる');
     reg.showNotification("やっほ〜🎉 通知テストやで！");
-      console.log(reg);
-      alert('けど動かん？');
   }
 </script>
   `;
