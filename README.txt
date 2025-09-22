@@ -1,5 +1,5 @@
-カルーセルで苦労している。
-backdropはbackdrop。
-カルーセルのボタンとかがbackdrop。
+ドロワー、トップシート、ボトムシート、ダイアログ、カルーセルなどのモジュール。
+上記モジュールを組み合わせたデモのショーケース。
 
-*:not(.overlay):last-of-typeはまだトップシートだけ
+cd fwModules
+deno run -A --watch main.ts
