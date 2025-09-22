@@ -8,6 +8,22 @@ const app = new Hono();
 
 WebSocketServer.setHandler(DemoApiHandler);
 
+
+import { Database } from "@db/sqlite";
+
+export const db = new Database("./sqlite.sqlite3", {
+  create: false,
+  int64: true,
+});
+db.exec("PRAGMA foreign_keys = ON");
+
+      const stmt = db.prepare(
+        `SELECT 1 + 2`,
+      );
+console.log(stmt.all());
+
+
+
 app.get("/ws", WebSocketServer.route());
 app.get("/favicon.ico", (c) => c.body(null, 204));
 app.get("/static/*", serveStatic({ root: "./" }));

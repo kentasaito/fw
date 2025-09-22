@@ -1,6 +1,7 @@
 {
   "lock": false,
   "imports": {
-    "@hono/hono": "jsr:@hono/hono@^4.8.5"
+    "@hono/hono": "jsr:@hono/hono@^4.8.5",
+    "@db/sqlite": "jsr:@db/sqlite@0.12.0"
   }
 }

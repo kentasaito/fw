@@ -13,6 +13,7 @@ export default function () {
       <a href="/ui/showcase/">Showcase</a>
       <h2>Logic</h2>
       <a href="/logic/webSocket/">Web Socket</a>
+      <a href="/logic/sqlite/">SQLite</a>
     </main>
   `;
 }
